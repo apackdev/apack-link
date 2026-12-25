@@ -1,6 +1,6 @@
 # apack-link
 
-One ordered stream between two systems of [apack](https://github.com/spankyed/apack): a window and its backend, or
+One ordered stream between two systems of [apack](https://github.com/apackdev/apack): a window and its backend, or
 any two things that run states. As a package, `@apackdev/link`.
 
 **What one system sends another arrives once, in the order it was sent, or the sender is told it did not.**
@@ -20,7 +20,7 @@ left behind on an older one: the wire is link 1, and a change to what crosses is
 
 apack's states talk across a boundary in a handful of ways: one asks and is answered, one tells, one follows a
 view and is shown what it holds. The design those states are written to
-([apack-state](https://github.com/spankyed/apack/blob/master/docs/plans/apack-state.md)) rests on the order
+([apack-state](https://github.com/apackdev/apack/blob/master/docs/plans/apack-state.md)) rests on the order
 between them. A window that is answered "created" has to have been shown the thing first, so the view's update
 and the answer have to arrive in the order they were sent.
 
@@ -303,7 +303,7 @@ Whoever holds the socket opens it, with whatever it needs to be let in.
 ## Specs under every order
 
 `@apackdev/link/testing` is what this package's own specs are written with, over the schedule of
-[`@apackdev/orderings`](https://github.com/spankyed/apack-orderings), which whoever uses this entry installs beside
+[`@apackdev/orderings`](https://github.com/apackdev/apack-orderings), which whoever uses this entry installs beside
 it. A schedule stands in for the event loop: each direction of a link is a lane, a lane keeps its order, and a
 scenario is run once for every way of choosing between lanes.
 
@@ -375,7 +375,7 @@ own: [a window on another machine](docs/deferred/remote-windows.md) and
 Never from npm. Each commit on `master` whose CI passed is released as `pkg-<commit>`, with the tarball attached:
 
 ```bash
-npm install https://github.com/spankyed/apack-link/releases/download/pkg-<commit>/apackdev-link-0.1.0.tgz
+npm install https://github.com/apackdev/apack-link/releases/download/pkg-<commit>/apackdev-link-0.1.0.tgz
 ```
 
 It has no dependencies at run time, and runs in a window and in Node from one source.

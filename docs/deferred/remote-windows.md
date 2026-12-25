@@ -33,7 +33,7 @@ none is built.
    that asked for something, dropped, and came back after its session was given up cannot tell whether the ask
    was done. On one machine its views say. Across a network it would ask again, so an ask would carry a key the
    backend keeps as a row in the step that does the work, and the same key again is answered with what was done.
-   This one is the state kernel's ([spankyed/apack-state](https://github.com/spankyed/apack-state)) and not a
+   This one is the state kernel's ([apackdev/apack-state](https://github.com/apackdev/apack-state)) and not a
    link's: what was done is in the database, and a link's memory is gone with the session.
 
 ## What it costs

@@ -68,7 +68,7 @@ a system (the kernel's)          this repository                     what carrie
   ```
 
   This is the kernel prototype's `Port` with its verbs named as the frames are. The prototype is in
-  `spankyed/apack`, on the branch of pull request 590, at `docs/plans/apack-state/prototype/state.mts`: search it
+  `apackdev/apack`, on the branch of pull request 590, at `docs/plans/apack-state/prototype/state.mts`: search it
   for `interface Port`, `carry(`, `toAWindow` and `connect:`. Its link is what steps 1 and 2 move here.
 
   ```ts
@@ -240,7 +240,7 @@ over memory, twenty over each of the others, since a real connection per order m
   no edges between messages, so each text crosses with its length before it.
 
 Which of these apack's windows and tools are carried on is apack's to decide, and is not decided: its deferred plan
-is `docs/plans/deferred/what-a-window-reaches-its-backend-over.md` (spankyed/apack#623). A link is the same over
+is `docs/plans/deferred/what-a-window-reaches-its-backend-over.md` (apackdev/apack#623). A link is the same over
 each, which is what lets that be decided later.
 
 Specs run a real `ws` server and client in one process (a development dependency), a `worker_threads` pair, and
@@ -379,8 +379,8 @@ and is not done here.
 
 As apack's other repositories do: each commit on `master` packs the package and attaches the tarball to a release
 tagged `pkg-<commit>`, which apack names in its `overrides` and moves with `npm run deps:pin`. The tarball is
-`apackdev-link-0.1.0.tgz`. `spankyed/apack-git`'s workflow is the one to follow, and
-`spankyed/apack`'s `scripts/lib/external-packages.mjs` the table it is named in.
+`apackdev-link-0.1.0.tgz`. `apackdev/apack-git`'s workflow is the one to follow, and
+`apackdev/apack`'s `scripts/lib/external-packages.mjs` the table it is named in.
 
 Also here:
 
