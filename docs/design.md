@@ -15,7 +15,7 @@ one ordered stream. That stream is the link.
 
 ## What was there before, and why it is not enough
 
-apack's windows reach their backend over tRPC on one WebSocket. Read on `spankyed/apack` at `e8cfccf4a5`,
+apack's windows reach their backend over tRPC on one WebSocket. Read on `apackdev/apack` at `e8cfccf4a5`,
 2026-11-22:
 
 - 21 procedures: 14 mutations, 4 queries and 3 subscriptions, in about 950 lines of transport.
